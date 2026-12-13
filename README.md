@@ -1,3 +1,5 @@
+![Bannière de Bot Discord IA avec Mistral](docs/banniere.png)
+
 # Bot Discord IA avec Mistral
 
 Bot Discord intelligent qui répond automatiquement aux messages en utilisant l'API Mistral.
